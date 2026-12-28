@@ -112,7 +112,7 @@ reads another tool's private state.
   null). Deciding an item that is not pending exits 1. The owning tool carries out what was approved. One inbox for
   several tools is then just a program calling these verbs (`saddlery approvals`). See `helpers/approvals.py`.
 - **Drafts to approve before publishing**: [contracts/drafts-hub.md](contracts/drafts-hub.md).
-- **Browser work**: a tool that needs a logged-in browser states it, and hands over to browser-agents if present.
+- **Browser work**: a tool that needs a logged-in browser states it, and hands over to browsie if present.
 
 ## 9. Skills
 

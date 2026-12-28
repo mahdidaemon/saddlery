@@ -9,9 +9,9 @@ url = "https://github.com/emoubarak/account-state-check.git"
 description = "Clear what coding agents and browser automation leave behind on a Linux machine"
 url = "https://github.com/emoubarak/agent-sweep.git"
 
-[tools.browser-agents]
+[tools.browsie]
 description = "Run online tasks on persistent, logged-in browsers, with a human for logins, captchas and final clicks"
-url = "https://github.com/emoubarak/browser-agents.git"
+url = "https://github.com/emoubarak/browsie.git"
 
 [tools.skill-router]
 description = "Suggest every skill that fits a prompt, by rules in your own words"
