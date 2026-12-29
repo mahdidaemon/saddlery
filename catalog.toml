@@ -22,7 +22,7 @@ description = "Send a task to the right model, by rules you write or a decision 
 url = "https://github.com/mahdidaemon/model-router.git"
 
 [tools.hindsight]
-description = "Search what you told your agents, and turn repeated corrections into rules"
+description = "Local cross-agent session memory and search (Antigravity, OpenCode, Codex, Pi, Claude Code)"
 url = "https://github.com/mahdidaemon/hindsight.git"
 
 [tools.content-board]

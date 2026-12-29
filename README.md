@@ -88,7 +88,7 @@ Skills, plugins and commands that you or your agent call when needed.
 
 | Tool | What it does |
 |---|---|
-| [hindsight](https://github.com/mahdidaemon/hindsight) | Search what you told your agents, and turn repeated corrections into rules |
+| [hindsight](https://github.com/mahdidaemon/hindsight) | Local cross-agent session memory and search (Antigravity, OpenCode, Codex, Pi, Claude Code) |
 | [skill-router](https://github.com/mahdidaemon/skill-router) | Suggest every skill that fits a prompt, by rules in your own words |
 | [model-router](https://github.com/mahdidaemon/model-router) | Send a task to the right model, by rules you write or a decision model you pick |
 | [issue-triage](https://github.com/mahdidaemon/issue-triage) | Judges open GitHub issues against the current code, and can fix the simple ones with a coding agent |
