@@ -48,7 +48,7 @@ def check_repo(repo_dir: Path) -> tuple[bool, list[str]]:
     css_files = [
         p
         for p in list(repo_dir.rglob("*.css")) + list(repo_dir.rglob("*.html"))
-        if not any(part in p.parts for part in (".git", "vendor", "node_modules", "profiles", "tests"))
+        if not any(part in p.parts for part in (".git", "vendor", "node_modules", "profiles", "tests", "instance"))
     ]
     has_v2_canvas = False
     legacy_hits: set[str] = set()
