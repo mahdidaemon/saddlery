@@ -4,7 +4,7 @@
 
 **A vendor-agnostic Unix toolkit convention for small, self-hosted AI agent tools, with self-rolling-back updates.**
 
-[![Tests](https://github.com/emoubarak/saddlery/actions/workflows/ci.yml/badge.svg)](https://github.com/emoubarak/saddlery/actions/workflows/ci.yml)
+[![Tests](https://github.com/mahdidaemon/saddlery/actions/workflows/ci.yml/badge.svg)](https://github.com/mahdidaemon/saddlery/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-3a9bff)](LICENSE)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3a9bff)
 ![Zero Dependencies](https://img.shields.io/badge/dependencies-stdlib%20only-30d158)
@@ -75,12 +75,12 @@ They stay up, with a page to use them. Your agents can use them too.
 
 | Tool | What it does |
 |---|---|
-| [browsie](https://github.com/emoubarak/browsie) | Run online tasks on persistent, logged-in browsers, with a human for logins, captchas and final clicks |
-| [routines](https://github.com/emoubarak/routines) | Scheduled AI tasks on systemd user timers, with a web page to read the runs and approve drafts before anything is published |
-| [local-inference](https://github.com/emoubarak/local-inference) | Arbitrate one GPU and the host RAM between local LLMs served by llama-swap and everything else |
-| [content-board](https://github.com/emoubarak/content-board) | Plan, publish and follow what you post across projects and accounts, with comment replies you approve |
+| [browsie](https://github.com/mahdidaemon/browsie) | Run online tasks on persistent, logged-in browsers, with a human for logins, captchas and final clicks |
+| [routines](https://github.com/mahdidaemon/routines) | Scheduled AI tasks on systemd user timers, with a web page to read the runs and approve drafts before anything is published |
+| [local-inference](https://github.com/mahdidaemon/local-inference) | Arbitrate one GPU and the host RAM between local LLMs served by llama-swap and everything else |
+| [content-board](https://github.com/mahdidaemon/content-board) | Plan, publish and follow what you post across projects and accounts, with comment replies you approve |
 
-Also an app, installed from its own README: [agentdesk](https://github.com/emoubarak/agentdesk), GitHub issues, a calendar and coding agent terminals in one page.
+Also an app, installed from its own README: [agentdesk](https://github.com/mahdidaemon/agentdesk), GitHub issues, a calendar and coding agent terminals in one page.
 
 ### Add-ons for your agent
 
@@ -88,13 +88,13 @@ Skills, plugins and commands that you or your agent call when needed.
 
 | Tool | What it does |
 |---|---|
-| [hindsight](https://github.com/emoubarak/hindsight) | Search what you told your agents, and turn repeated corrections into rules |
-| [skill-router](https://github.com/emoubarak/skill-router) | Suggest every skill that fits a prompt, by rules in your own words |
-| [model-router](https://github.com/emoubarak/model-router) | Send a task to the right model, by rules you write or a decision model you pick |
-| [issue-triage](https://github.com/emoubarak/issue-triage) | Judges open GitHub issues against the current code, and can fix the simple ones with a coding agent |
-| [account-state-check](https://github.com/emoubarak/account-state-check) | A browser agent reads your staging app as a chosen account state, and the database gives the verdict |
-| [mobile-shot](https://github.com/emoubarak/mobile-shot) | Screenshot and probe a web page the way a phone sees it |
-| [agent-sweep](https://github.com/emoubarak/agent-sweep) | Clear what coding agents and browser automation leave behind on a Linux machine |
+| [hindsight](https://github.com/mahdidaemon/hindsight) | Search what you told your agents, and turn repeated corrections into rules |
+| [skill-router](https://github.com/mahdidaemon/skill-router) | Suggest every skill that fits a prompt, by rules in your own words |
+| [model-router](https://github.com/mahdidaemon/model-router) | Send a task to the right model, by rules you write or a decision model you pick |
+| [issue-triage](https://github.com/mahdidaemon/issue-triage) | Judges open GitHub issues against the current code, and can fix the simple ones with a coding agent |
+| [account-state-check](https://github.com/mahdidaemon/account-state-check) | A browser agent reads your staging app as a chosen account state, and the database gives the verdict |
+| [mobile-shot](https://github.com/mahdidaemon/mobile-shot) | Screenshot and probe a web page the way a phone sees it |
+| [agent-sweep](https://github.com/mahdidaemon/agent-sweep) | Clear what coding agents and browser automation leave behind on a Linux machine |
 
 ## Contents
 
