@@ -1,7 +1,7 @@
 # Contract: a drafts hub
 
 A tool that writes texts (the writer) can hand them to any program that lets a person approve them (the hub).
-Optional on both sides: the writer works alone without a hub. Implemented by routines (hub) and social-drafts (writer).
+Optional on both sides: the writer works alone without a hub. Implemented by routines (hub) and content-board (writer).
 
 ## Command
 
