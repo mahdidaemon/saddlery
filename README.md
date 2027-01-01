@@ -91,7 +91,7 @@ Skills, plugins and commands that you or your agent call when needed.
 | [hindsight](https://github.com/mahdidaemon/hindsight) | Local cross-agent session memory and search (Antigravity, OpenCode, Codex, Pi, Claude Code) |
 | [skill-router](https://github.com/mahdidaemon/skill-router) | Suggest every skill that fits a prompt, by rules in your own words |
 | [model-router](https://github.com/mahdidaemon/model-router) | Send a task to the right model, by rules you write or a decision model you pick |
-| [issue-triage](https://github.com/mahdidaemon/issue-triage) | Judges open GitHub issues against the current code, and can fix the simple ones with a coding agent |
+| [agent-loop](https://github.com/mahdidaemon/agent-loop) | Judges open GitHub issues against the current code, and can fix the simple ones with a coding agent |
 | [account-state-check](https://github.com/mahdidaemon/account-state-check) | A browser agent reads your staging app as a chosen account state, and the database gives the verdict |
 | [mobile-shot](https://github.com/mahdidaemon/mobile-shot) | Screenshot and probe a web page the way a phone sees it |
 | [agent-sweep](https://github.com/mahdidaemon/agent-sweep) | Clear what coding agents and browser automation leave behind on a Linux machine |

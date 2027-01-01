@@ -29,9 +29,9 @@ url = "https://github.com/mahdidaemon/hindsight.git"
 description = "Plan, publish and follow what you post across projects and accounts, with comment replies you approve"
 url = "https://github.com/mahdidaemon/content-board.git"
 
-[tools.issue-triage]
+[tools.agent-loop]
 description = "Judges open GitHub issues against the current code, and can fix the simple ones with a coding agent"
-url = "https://github.com/mahdidaemon/issue-triage.git"
+url = "https://github.com/mahdidaemon/agent-loop.git"
 
 [tools.local-inference]
 description = "Arbitrate one GPU and the host RAM between local LLMs served by llama-swap and everything else"
